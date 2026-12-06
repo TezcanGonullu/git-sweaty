@@ -16807,5 +16807,18 @@
     "start_date_local": "2026-12-05T13:33:13Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 26300.2,
+    "elevation_gain": 153.0,
+    "id": "21249770497",
+    "moving_time": 3383.0,
+    "name": "TrainingPeaks Virtual - Workout: Endurance Ride (60 mins)",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-06T15:03:22Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
