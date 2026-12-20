@@ -16898,5 +16898,18 @@
     "start_date_local": "2026-12-19T09:05:01Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 24838.2,
+    "elevation_gain": 227.0,
+    "id": "21411478888",
+    "moving_time": 3463.0,
+    "name": "TrainingPeaks Virtual - Fast Finish",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-20T17:35:37Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
